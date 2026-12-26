@@ -1,4 +1,4 @@
-```markdown
+
 # Breast Cancer Classification & Model Comparison
 
 This repository contains a comprehensive machine learning workflow for classifying breast tumors as either **Malignant (1)** or **Benign (0)** using the Breast Cancer Wisconsin (Diagnostic) Dataset.
@@ -22,15 +22,6 @@ The dataset (`data.csv`) contains diagnostic measurements computed from a digiti
 - **Instances**: 569
 - **Features**: 30 numeric physical features (radius, texture, perimeter, area, smoothness, compactness, concavity, etc.)
 - **Target variable (`diagnosis`)**: `M` (Malignant) or `B` (Benign)
-
-## Installation & Requirements
-To run this project locally, clone the repository and install the required Python packages:
-
-```bash
-git clone https://github.com/yourusername/breast-cancer-classification.git
-cd breast-cancer-classification
-pip install -r requirements.txt
-```
 
 ### `requirements.txt` Dependencies
 ```text
