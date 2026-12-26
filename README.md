@@ -6,7 +6,6 @@ This repository contains a comprehensive machine learning workflow for classifyi
 ## 📌 Table of Contents
 - [Project Overview](#project-overview)
 - [Dataset Description](#dataset-description)
-- [Installation & Requirements](#installation--requirements)
 - [Workflow & Preprocessing](#workflow--preprocessing)
 - [Model Comparison & Evaluation](#model-comparison--evaluation)
 - [Results](#results)
